@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ちいさな藍美術館｜美山かやぶきの里の藍染美術館</title>
+<meta name="description" content="京都府南丹市美山町、かやぶきの里にある藍染の私設美術館。1796年に建てられた庄屋の家で、世界中から集めた藍染を展示し、灰汁発酵の藍建てを行う工房も併設しています。大人300円。冬期は休館期間があるため、開館日はお電話でご確認ください。">
+<meta property="og:title" content="ちいさな藍美術館｜美山かやぶきの里の藍染美術館">
+<meta property="og:description" content="美山の茅葺きに、世界の藍が棲む。1796年築の庄屋の家で、世界中の藍染に出会う美術館です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=1200&amp;h=756&amp;auto=format&amp;fit=crop&amp;rect=120,330,3100,1937">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23102437'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23efefe8' font-family='serif'%3E藍%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Zen+Old+Mincho:wght@500;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Museum",
+  "name": "ちいさな藍美術館",
+  "address": { "@type": "PostalAddress", "postalCode": "601-0712", "addressRegion": "京都府", "addressLocality": "南丹市美山町", "streetAddress": "北上牧41" },
+  "telephone": "0771-77-0746"
+}
+</script>
+<style>
+:root {
+  /* 色：藍・生成り・茅の金（金はボタンだけ） */
+  --indigo: #102437;
+  --indigo-mid: #1d3f5b;
+  --paper: #efefe8;
+  --accent: #e3c07a;
+  --line: rgba(16, 36, 55, .32);
+  /* 文字 */
+  --head: "Zen Old Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --fs-h: 26px;
+  --fs-s: 20px;
+  --fs-b: 16px;
+  --fs-n: 12px;
+  /* 余白・角 */
+  --pad: 20px;
+  --section: 96px;
+  --radius: 0;
+  --bar: 56px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); background: var(--paper); color: var(--indigo); font: 400 var(--fs-b)/1.8 var(--sans); line-break: strict; overflow-wrap: anywhere; text-wrap: pretty; }
+h1, h2, h3, p, dl, dd, ol { margin: 0; }
+ol { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--head); font-weight: 500; line-height: 1.4; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: #24425a; filter: saturate(.72) contrast(1.05); }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 var(--pad); }
+.section { padding: var(--section) 0; }
+.dark { --line: rgba(239, 239, 232, .36); background: var(--indigo); color: var(--paper); }
+.mid { background: var(--indigo-mid); }
+.phrase { display: inline-block; }
+.label { margin-bottom: 16px; font: 500 var(--fs-n)/1.4 var(--head); letter-spacing: .24em; }
+.title { font-size: var(--fs-h); letter-spacing: .08em; }
+.sub { font-size: var(--fs-s); letter-spacing: .06em; }
+.photo { overflow: hidden; border-radius: var(--radius); }
+.link { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ボタン */
+.button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 8px 24px; border-radius: var(--radius); background: var(--accent); color: var(--indigo); font-weight: 500; line-height: 1.4; letter-spacing: .08em; text-decoration: none; transition: opacity .3s ease; }
+.button:hover { opacity: .88; }
+
+/* ヘッダー */
+.header { position: absolute; z-index: 3; inset: 0 0 auto; color: var(--paper); }
+.header-inner { display: flex; align-items: center; min-height: 56px; }
+.brand { font: 500 var(--fs-n)/1.4 var(--head); letter-spacing: .2em; }
+
+/* 藍一色に染めた写真（ファーストビューと最終CTA） */
+.dyed { position: absolute; inset: 0; overflow: hidden; isolation: isolate; background: var(--indigo); }
+.dyed picture { display: block; height: 100%; }
+.dyed img { filter: grayscale(1) contrast(1.16); }
+.dyed::before { content: ""; position: absolute; z-index: 1; inset: 0; background: #6d9fc4; mix-blend-mode: multiply; }
+.dyed::after { content: ""; position: absolute; z-index: 1; inset: 0; background: var(--shade); }
+
+/* ファーストビュー */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; background: var(--indigo); color: var(--paper); }
+.hero .dyed { --shade: linear-gradient(to bottom, rgba(16, 36, 55, .8), rgba(16, 36, 55, .4) 28%, rgba(16, 36, 55, 0) 40%, rgba(16, 36, 55, .84) 60%, #102437 84%); }
+.hero-photo img { animation: zoom 20s ease-out both; }
+@keyframes zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+.hero-inner { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding-top: 64px; padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+.hero-name { font-size: 56px; font-weight: 700; line-height: 1.12; letter-spacing: .06em; }
+.hero-name span { display: block; white-space: nowrap; }
+.hero-copy { font: 500 22px/1.5 var(--head); letter-spacing: .06em; }
+.hero-copy .phrase, .final-title .phrase { display: block; white-space: nowrap; }
+.hero-sub { margin: 8px 0 16px; font-size: 16px; line-height: 1.6; }
+.hero-info { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 8px; margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(239, 239, 232, .4); line-height: 1.5; white-space: nowrap; }
+.hero-info dt { font-size: var(--fs-n); }
+.hero-info dd { font: 500 15px/1.5 var(--head); }
+
+/* 選ばれる理由 */
+.reasons { display: grid; gap: 64px; margin-top: 40px; }
+.reason { display: grid; gap: 24px; }
+.reason-photo { aspect-ratio: 3 / 2; }
+.reason:nth-child(odd) .reason-photo { margin-left: calc(var(--pad) * -1); }
+.reason:nth-child(even) .reason-photo { margin-right: calc(var(--pad) * -1); }
+.reason-number { display: flex; align-items: center; gap: 16px; font: 500 32px/1 var(--head); }
+.reason-number::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+.reason h3 { margin-top: 16px; }
+.reason p { margin-top: 8px; }
+
+/* 展示と工房 */
+.show { padding-bottom: var(--section); }
+.cloth { position: relative; height: 72vw; min-height: 280px; max-height: 720px; overflow: hidden; }
+.cloth::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(16, 36, 55, 0) 48%, #102437); }
+.show-head { position: relative; margin-top: -24px; }
+.rooms { display: grid; gap: 64px; margin-top: 40px; }
+.room-photo { aspect-ratio: 4 / 3; margin: 0 calc(var(--pad) * -1) 24px; }
+.room p { margin-top: 8px; }
+.vat { position: relative; }
+.vat::after { content: ""; position: absolute; inset: 0; background: #1b3d5a; mix-blend-mode: screen; }
+
+/* 作家について：「藍」の字を、藍染の布で染め抜く */
+.artist { position: relative; overflow: hidden; }
+.glyph { display: block; margin: 0 0 24px -8px; background: #24557a url("https://images.unsplash.com/photo-1783762774066-65559f814568?q=80&w=900&h=900&auto=format&fit=crop") center / cover; -webkit-background-clip: text; background-clip: text; color: transparent; font: 700 min(80vw, 336px)/1.08 var(--head); }
+.years { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.years li { padding: 24px 0; border-top: 1px solid var(--line); }
+.years strong { display: block; font: 500 32px/1.2 var(--head); letter-spacing: .02em; }
+.years p { margin-top: 8px; }
+.why { display: grid; gap: 24px; margin-top: 64px; }
+.stream-photo { aspect-ratio: 4 / 3; margin-right: calc(var(--pad) * -1); }
+.why p { margin-top: 8px; }
+
+/* ご来館案内 */
+.hours { margin-top: 40px; font: 500 48px/1.1 var(--head); letter-spacing: 0; white-space: nowrap; }
+.hours small { display: block; margin-bottom: 8px; font-size: 16px; letter-spacing: .08em; }
+.week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 24px; font: 500 18px/1 var(--head); text-align: center; }
+.week span { padding: 16px 0; border: 1px solid var(--paper); background: var(--paper); color: var(--indigo); }
+.week .off { border-color: var(--line); background: none; color: var(--paper); }
+.week small { display: block; margin-top: 8px; font: 400 var(--fs-n)/1 var(--sans); }
+.table { width: 100%; margin-top: 40px; border-collapse: collapse; border-bottom: 1px solid var(--line); }
+.table th, .table td { padding: 16px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: baseline; }
+.table th { width: 104px; font-weight: 500; }
+.visit-call { margin-top: 24px; }
+
+/* アクセス */
+.access-grid { display: grid; gap: 40px; margin-top: 40px; }
+.access-grid > * { min-width: 0; }
+.facts { align-self: start; border-bottom: 1px solid var(--line); }
+.facts > div { display: grid; grid-template-columns: 80px 1fr; align-items: baseline; padding: 16px 0; border-top: 1px solid var(--line); }
+.facts dt { font-weight: 500; }
+.facts .link { margin: -8px 0; }
+.map { margin: 0 calc(var(--pad) * -1); }
+.map iframe { display: block; width: 100%; height: 400px; border: 0; background: #d3d9dc; filter: grayscale(.6); }
+.map .link { margin: 8px var(--pad) 0; }
+
+/* よくある質問 */
+.faq-list { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.faq-item { border-top: 1px solid var(--line); }
+.faq-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 72px; padding: 16px 0; border: 0; background: none; color: inherit; font: 500 17px/1.6 var(--head); letter-spacing: .02em; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .3s ease; }
+.faq-mark::after { transform: rotate(90deg); }
+.faq-button[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 32px 24px 0; }
+
+/* 最終CTA */
+.final { position: relative; overflow: hidden; padding: 240px 0 96px; }
+.final .dyed { --shade: linear-gradient(to bottom, rgba(29, 63, 91, 1), rgba(16, 36, 55, 0) 24%, rgba(16, 36, 55, .8) 72%); }
+.final .wrap { position: relative; }
+.final-title { font-size: 26px; letter-spacing: .06em; line-height: 1.6; }
+.final-text { margin: 24px 0 40px; }
+.final .button { max-width: 480px; min-height: 80px; font-size: 20px; }
+
+/* フッター */
+.footer { padding: 64px 0 40px; }
+.footer-name { font: 700 24px/1.4 var(--head); letter-spacing: .12em; }
+.footer-en { margin-bottom: 16px; font: 500 var(--fs-n)/1.6 var(--head); letter-spacing: .16em; }
+.footer .note { margin-top: 24px; font-size: var(--fs-n); }
+.footer .credit { margin-top: 40px; font-size: 11px; opacity: .84; }
+
+/* 固定バー（スマホだけ。ファーストビューを過ぎてから出す） */
+.fixed-bar { position: fixed; z-index: 10; inset: auto 0 0; padding-bottom: env(safe-area-inset-bottom); background: var(--accent); color: var(--indigo); transition: transform .3s ease, visibility .3s; }
+.js .fixed-bar:not(.is-shown) { visibility: hidden; transform: translateY(100%); }
+.fixed-bar a { display: flex; align-items: center; justify-content: center; height: var(--bar); font-weight: 500; letter-spacing: .08em; text-decoration: none; }
+.fixed-bar a:focus-visible { outline-offset: -8px; }
+
+/* フェードイン */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease var(--delay, 0s), transform .6s ease var(--delay, 0s); }
+.js .fade.is-visible { opacity: 1; transform: none; }
+.late { --delay: .1s; }
+
+@media (max-width: 374px) {
+  :root { --fs-h: 23px; }
+  .hero-name { font-size: 48px; }
+  .hero-copy, .final-title { font-size: 20px; }
+  .hero-info { gap: 4px; }
+  .hero-info dd { font-size: 13px; }
+  .hours { font-size: 42px; }
+}
+@media (min-width: 768px) {
+  :root { --fs-h: 40px; --fs-s: 24px; --pad: 40px; --section: 120px; }
+  body { padding-bottom: 0; }
+  .fixed-bar { display: none; }
+  .header-inner { min-height: 80px; }
+  .brand { font-size: 14px; }
+  .hero-inner { padding-top: 96px; padding-bottom: 40px; }
+  .hero-name { font-size: 104px; }
+  .hero-copy { font-size: 40px; }
+  .hero-sub { margin: 16px 0 24px; }
+  .hero .button { width: 320px; }
+  .hero-info { justify-content: start; gap: 64px; margin-top: 40px; padding-top: 24px; }
+  .hero-info dd { font-size: 20px; }
+  .reasons { gap: 96px; margin-top: 64px; }
+  .reason { grid-template-columns: 7fr 5fr; gap: 64px; align-items: center; }
+  .reason:nth-child(even) { grid-template-columns: 5fr 7fr; }
+  .reason:nth-child(even) > :first-child { order: 2; }
+  .reason:nth-child(odd) .reason-photo { margin-left: min(-40px, calc(550px - 50vw - 40px)); }
+  .reason:nth-child(even) .reason-photo { margin-right: min(-40px, calc(550px - 50vw - 40px)); }
+  .cloth { height: 56vw; }
+  .show-head { margin-top: -64px; }
+  .rooms { grid-template-columns: 7fr 5fr; gap: 40px; margin-top: 64px; }
+  .room-photo { height: 400px; aspect-ratio: auto; margin: 0 0 24px; }
+  .room:nth-child(2) { padding-top: 96px; }
+  .artist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .glyph { margin: 0 0 0 -24px; font-size: min(46vw, 560px); }
+  .artist .title { font-size: 32px; }
+  .why { grid-template-columns: 5fr 7fr; gap: 64px; align-items: center; margin-top: 96px; }
+  .stream-photo { order: 2; aspect-ratio: 3 / 2; margin-right: min(-40px, calc(550px - 50vw - 40px)); }
+  .hours { font-size: 88px; }
+  .week { font-size: 24px; gap: 8px; }
+  .week span { padding: 24px 0; }
+  .table th { width: 200px; }
+  .visit-call { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+  .map { margin: 0; }
+  .map .link { margin: 8px 0 0; }
+  .faq-button { font-size: 18px; }
+  .final { padding: 320px 0 120px; }
+  .final-title { font-size: 40px; }
+}
+@media (min-width: 1024px) {
+  .hero .dyed { --shade: linear-gradient(to right, rgba(16, 36, 55, .92), rgba(16, 36, 55, .64) 36%, rgba(16, 36, 55, 0) 60%), linear-gradient(to bottom, rgba(16, 36, 55, .4), rgba(16, 36, 55, 0) 40%, rgba(16, 36, 55, 0) 56%, rgba(16, 36, 55, .92) 88%); }
+  .hero-name { font-size: 112px; }
+  .artist .title { font-size: 40px; }
+  .access-grid { grid-template-columns: 5fr 6fr; gap: 64px; margin-top: 64px; }
+  .faq-grid { display: grid; grid-template-columns: 4fr 7fr; gap: 64px; }
+  .faq-list { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="header">
+  <div class="wrap header-inner">
+    <p class="brand" lang="en">THE LITTLE INDIGO MUSEUM</p>
+  </div>
+</header>
+
+<main>
+
+<!-- ファーストビュー -->
+<section class="hero">
+  <div class="hero-photo dyed"><picture><source media="(min-width:1024px)" srcset="https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop&amp;rect=120,330,3100,1937 1600w, https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=2000&amp;h=1250&amp;auto=format&amp;fit=crop&amp;rect=120,330,3100,1937 2000w" sizes="100vw"><img src="https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=1000&amp;h=1770&amp;auto=format&amp;fit=crop&amp;rect=1480,60,1390,2460" srcset="https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=800&amp;h=1416&amp;auto=format&amp;fit=crop&amp;rect=1480,60,1390,2460 800w, https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=1000&amp;h=1770&amp;auto=format&amp;fit=crop&amp;rect=1480,60,1390,2460 1000w" sizes="100vw" width="1000" height="1770" alt="山のふもとの田んぼに立つ、茅葺き屋根の家" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.previousElementSibling.remove();this.srcset='';this.src='https://images.unsplash.com/photo-1786779626244-05ee3c74ee07?q=80&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop'"></picture></div>
+  <div class="wrap hero-inner">
+    <h1 class="hero-name"><span>ちいさな</span><span>藍美術館</span></h1>
+    <div class="hero-foot">
+      <p class="hero-copy"><span class="phrase">美山の茅葺きに、</span><span class="phrase">世界の藍が棲む。</span></p>
+      <p class="hero-sub"><span class="phrase">かやぶきの里の1796年築の家で、</span><span class="phrase">世界中の藍染に出会う美術館です。</span></p>
+      <a class="button" href="tel:0771770746">電話で確認する</a>
+      <dl class="hero-info">
+        <div><dt>開館時間</dt><dd>11:00〜17:00</dd></div>
+        <div><dt>休館</dt><dd>水・木・金</dd></div>
+        <div><dt>場所</dt><dd>京都・美山</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 選ばれる理由 -->
+<section class="section" aria-labelledby="reason-title">
+  <div class="wrap">
+    <p class="label" lang="en">REASON</p>
+    <h2 class="title" id="reason-title"><span class="phrase">家も、布も、桶の中も。</span><span class="phrase">すべてが見どころです</span></h2>
+    <div class="reasons">
+      <article class="reason fade">
+        <div class="photo reason-photo"><img src="https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;rect=1655,850,1000,667" srcset="https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;rect=1655,850,1000,667 800w, https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;rect=1655,850,1000,667 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="800" alt="苔の生えた、厚い茅葺き屋根の軒先" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1786779626244-05ee3c74ee07?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <div>
+          <p class="reason-number">01</p>
+          <h3 class="sub"><span class="phrase">村でいちばん大きな</span><span class="phrase">茅葺きの家</span></h3>
+          <p>1796年に、庄屋の中野家の家として建てられました。村内最大の茅葺き農家で、建物そのものが見どころです。</p>
+        </div>
+      </article>
+      <article class="reason fade">
+        <div class="photo reason-photo"><img src="https://images.unsplash.com/photo-1783762774066-65559f814568?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;rect=930,770,1100,733" srcset="https://images.unsplash.com/photo-1783762774066-65559f814568?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;rect=930,770,1100,733 800w, https://images.unsplash.com/photo-1783762774066-65559f814568?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;rect=930,770,1100,733 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="800" alt="丸い紋と格子を白く染め抜いた、藍染の布の細部" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1531169509526-f8f1fdaa4a67?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <div>
+          <p class="reason-number">02</p>
+          <h3 class="sub"><span class="phrase">世界中から集めた、</span><span class="phrase">数百点の藍染</span></h3>
+          <p>藍染作家の新道弘之が集めた、世界各地の藍染です。布を入れ替えながら展示しています。</p>
+        </div>
+      </article>
+      <article class="reason fade">
+        <div class="photo reason-photo"><img src="https://images.unsplash.com/photo-1489852231136-26799b11e3d3?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1489852231136-26799b11e3d3?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1489852231136-26799b11e3d3?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="800" alt="暗い軒下に積み上げた薪" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1540908113788-a6ad85e1aa06?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <div>
+          <p class="reason-number">03</p>
+          <h3 class="sub"><span class="phrase">灰汁で発酵させる、</span><span class="phrase">昔ながらの藍建て</span></h3>
+          <p>染料に化学合成物質は使いません。木の灰からとる灰汁で、藍を発酵させています。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 展示と工房 -->
+<section class="show dark" aria-labelledby="show-title">
+  <div class="cloth"><img src="https://images.unsplash.com/photo-1783762774066-65559f814568?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1783762774066-65559f814568?q=80&amp;w=800&amp;h=500&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1783762774066-65559f814568?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width:768px) 100vw, 180vw" width="1600" height="1000" alt="つる草と丸い紋を染めた、深い青の藍染の布" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1531169509526-f8f1fdaa4a67?q=80&amp;w=800&amp;h=500&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap show-head">
+    <p class="label" lang="en">COLLECTION &amp; STUDIO</p>
+    <h2 class="title" id="show-title"><span class="phrase">屋根裏で布を見て、</span><span class="phrase">入口で藍をのぞく</span></h2>
+    <div class="rooms">
+      <article class="room fade">
+        <div class="photo room-photo"><img src="https://images.unsplash.com/photo-1786779626180-4858065b1722?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1786779626180-4858065b1722?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1786779626180-4858065b1722?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="900" alt="古い家の暗い室内から、格子窓ごしに見る緑の里" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1593579329655-d4ebec1d4c94?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div>
+        <h3 class="sub">屋根裏の展示室</h3>
+        <p>茅葺き屋根の真下が、藍染の展示室です。世界各地の布を、古い家の屋根裏で見られます。</p>
+      </article>
+      <article class="room fade late">
+        <div class="photo room-photo vat"><img src="https://images.unsplash.com/photo-1584886448456-daeda435c742?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1584886448456-daeda435c742?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5 800w, https://images.unsplash.com/photo-1584886448456-daeda435c742?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="900" alt="暗い液面に広がる、丸い波紋" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1590818048709-2d2d042a5aff?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div>
+        <h3 class="sub">入口の隣の工房</h3>
+        <p>新道弘之が藍染を続ける工房です。藍の染料の桶をのぞくことができます。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 作家について -->
+<section class="section artist" aria-labelledby="artist-title">
+  <div class="wrap">
+    <div class="artist-grid">
+      <span class="glyph" aria-hidden="true">藍</span>
+      <div>
+        <p class="label" lang="en">ARTIST</p>
+        <h2 class="title" id="artist-title"><span class="phrase">新道弘之、</span><span class="phrase">藍に出会い、</span><span class="phrase">藍と暮らす</span></h2>
+        <ol class="years">
+          <li><strong>1960年代後半</strong><p>京都市立美術大学に在学中、藍染と出会う。</p></li>
+          <li><strong>1981年</strong><p>家族で美山町へ移り住み、この家を染め工房に改装。</p></li>
+          <li><strong>2004年</strong><p>ちいさな藍美術館を開設。</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="why fade">
+      <div class="photo stream-photo"><img src="https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="900" alt="森の岩の間を流れる、澄んだ水" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1590818048709-2d2d042a5aff?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div>
+      <div>
+        <h3 class="sub"><span class="phrase">美山を選んだのは、</span><span class="phrase">灰と水のため</span></h3>
+        <p>藍建てには、木を燃やした灰が要ります。美山には、木を燃やせる環境ときれいな地下水がありました。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ご来館案内 -->
+<section class="section dark" aria-labelledby="visit-title">
+  <div class="wrap">
+    <p class="label" lang="en">VISIT</p>
+    <h2 class="title" id="visit-title"><span class="phrase">開館日を確かめて、</span><span class="phrase">美山へ</span></h2>
+    <p class="hours"><small>開館時間</small>11:00〜17:00</p>
+    <div class="week" role="img" aria-label="開館は月曜・火曜・土曜・日曜、休館は水曜・木曜・金曜"><span>月<small>開館</small></span><span>火<small>開館</small></span><span class="off">水<small>休館</small></span><span class="off">木<small>休館</small></span><span class="off">金<small>休館</small></span><span>土<small>開館</small></span><span>日<small>開館</small></span></div>
+    <table class="table">
+      <tbody>
+        <tr><th scope="row">休館日</th><td>水曜・木曜・金曜<span class="phrase"></span></td></tr>
+        <tr><th scope="row">冬期</th><td>休館期間があります</td></tr>
+        <tr><th scope="row">入館料</th><td>大人300円</td></tr>
+      </tbody>
+    </table>
+    <div class="visit-call">
+      <p>お出かけ前に、開館日と時間をお電話でご確認ください。</p>
+      <a class="link" href="tel:0771770746">0771-77-0746</a>
+    </div>
+  </div>
+</section>
+
+<!-- アクセス -->
+<section class="section" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="label" lang="en">ACCESS</p>
+    <h2 class="title" id="access-title"><span class="phrase">かやぶきの里の中に、</span><span class="phrase">美術館があります</span></h2>
+    <div class="access-grid">
+      <dl class="facts fade">
+        <div><dt>所在地</dt><dd>〒601-0712<br>京都府南丹市美山町北上牧41</dd></div>
+        <div><dt>目印</dt><dd>かやぶきの里（重要伝統的建造物群保存地区）の中</dd></div>
+        <div><dt>電話</dt><dd><a class="link" href="tel:0771770746">0771-77-0746</a></dd></div>
+      </dl>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%8D%97%E4%B8%B9%E5%B8%82%E7%BE%8E%E5%B1%B1%E7%94%BA%E5%8C%97%E4%B8%8A%E7%89%A741+%E3%81%A1%E3%81%84%E3%81%95%E3%81%AA%E8%97%8D%E7%BE%8E%E8%A1%93%E9%A4%A8&amp;output=embed" title="ちいさな藍美術館の地図" width="600" height="400" loading="lazy"></iframe>
+        <a class="link" href="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%8D%97%E4%B8%B9%E5%B8%82%E7%BE%8E%E5%B1%B1%E7%94%BA%E5%8C%97%E4%B8%8A%E7%89%A741+%E3%81%A1%E3%81%84%E3%81%95%E3%81%AA%E8%97%8D%E7%BE%8E%E8%A1%93%E9%A4%A8" target="_blank" rel="noopener">Googleマップで場所を見る</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- よくある質問 -->
+<section class="section dark mid" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="label" lang="en">FAQ</p>
+      <h2 class="title" id="faq-title"><span class="phrase">訪ねる前の、</span><span class="phrase">小さな疑問に</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-1">いつ開いていますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-1">月・火・土・日曜の11:00〜17:00です。水・木・金曜は休館しています。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-2">入館料はいくらですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-2">大人300円です。大人以外の料金は、お電話でお尋ねください。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-3">工房は見られますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-3">はい、藍の染料の桶をのぞけます。工房が美術館の入口の隣にあるためです。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-4">冬も開いていますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-4">休館期間があります。時期は年によって違うため、お電話でご確認ください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 最終CTA -->
+<section class="final dark" aria-labelledby="final-title">
+  <div class="dyed"><img src="https://images.unsplash.com/photo-1590818048709-2d2d042a5aff?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1590818048709-2d2d042a5aff?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1590818048709-2d2d042a5aff?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width:768px) 100vw, 180vw" width="1600" height="1067" alt="藍色に揺れる水面" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1584886448456-daeda435c742?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap fade">
+    <h2 class="final-title" id="final-title"><span class="phrase">美山の茅葺きに、</span><span class="phrase">世界の藍が棲む。</span></h2>
+    <p class="final-text"><span class="phrase">今日は開いているか、冬はいつ休みか。</span><span class="phrase">まずは一本、お電話ください。</span></p>
+    <a class="button" href="tel:0771770746">電話で確認する</a>
+  </div>
+</section>
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-name">ちいさな藍美術館</p>
+    <p class="footer-en" lang="en">THE LITTLE INDIGO MUSEUM</p>
+    <p>〒601-0712 京都府南丹市美山町北上牧41</p>
+    <p><a class="link" href="tel:0771770746">0771-77-0746</a></p>
+    <p class="note">このサイトはちいさな藍美術館の紹介ページです。写真はイメージです。</p>
+    <p class="credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ用の固定バー -->
+<div class="fixed-bar"><a href="tel:0771770746">電話する</a></div>
+
+<script>
+(function () {
+  // よくある質問の開閉
+  document.querySelectorAll(".faq-button").forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute("aria-controls"));
+    answer.hidden = true;
+    button.addEventListener("click", function () {
+      var open = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!open));
+      answer.hidden = open;
+    });
+  });
+  var items = document.querySelectorAll(".fade");
+  var bar = document.querySelector(".fixed-bar");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(function (item) { item.classList.add("is-visible"); });
+    bar.classList.add("is-shown");
+    return;
+  }
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle("is-shown", !entries[entries.length - 1].isIntersecting);
+  }).observe(document.querySelector(".hero"));
+  // スクロールに合わせたフェードイン
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  items.forEach(function (item) { observer.observe(item); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
